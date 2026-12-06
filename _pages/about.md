@@ -34,6 +34,8 @@ During my internship at **Delhivery**, I built a [Parcel Dimensioning System](/p
 
 I also built a [Mars Rover with Autonomous Obstacle Navigation and Avoidance Classification](/projects/mars-rover/) — a rocker-bogie rover that autonomously classifies terrain, plans routes, and navigates rough surfaces using stereo vision, IMU, and ultrasonic sensors, all at a fraction of the cost of comparable open-source designs.
 
+I interned with **Rakkshak**, the ambulance provider for the Delhi government, where I did a [data analysis of their emergency fleet operations](/projects/cats-rakkshak/) — identifying deployment and maintenance improvements that could reduce average response times by 60% without adding any vehicles.
+
 
 **Programming:** Python
 
