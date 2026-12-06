@@ -2,7 +2,7 @@
 layout: page
 title: Emergency Ambulance Fleet Analytics — Rakkshak / CATS 102
 description: Data analysis internship with Delhi government's free ambulance service, identifying operational improvements that could reduce average response times by 60% without adding vehicles.
-img: assets/img/projects/coming-soon-thumb.jpg
+img: assets/img/projects/rakkshak-thumb.png
 importance: 5
 category:
 ---
